@@ -4,9 +4,16 @@ __pycache__/
 .venv/
 .idea/
 labs/lab01/data/
+labs/lab02/dump.json
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*
+labs/lab03/static
+hidden/
+
 passwords.txt
 rockyou.txt
 
 *.log
 *.csv
-*.json
