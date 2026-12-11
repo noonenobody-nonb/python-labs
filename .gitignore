@@ -14,6 +14,11 @@ hidden/
 
 passwords.txt
 rockyou.txt
+.env
 
 *.log
 *.csv
+.pytest_cache/
+
+# Лаб. 5: один комплект вихідних файлів має бути в Git
+!labs/lab05/results/run_01/*.csv
